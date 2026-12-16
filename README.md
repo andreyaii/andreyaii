@@ -72,9 +72,6 @@
 ## 🐍 Contribution Snake
 ![Snake animation](https://raw.githubusercontent.com/andreyaii/andreyaii/output/github-contribution-grid-snake-dark.svg)
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=andreyaii&bg_color=0d1117&color=ffb6c1&line=ffb6c1&point=ff1493&hide_border=true" width="100%">
-</p>
 
 <div align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=andreyaii.andreyaii&left_color=pink&right_color=deeppink" />
